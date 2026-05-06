@@ -13,6 +13,10 @@ public class Animal {
 	    public void respirar() {
 	        System.out.println("El animal esta respirando");
 	    }
+	
+	    public void imprimirDatos() {
+    		System.out.println("Datos del animal impresos en consola.");
+	     }
 
 	    public void mostrarInfo() {
    	 	System.out.println("Este es un animal del ecosistema.");
