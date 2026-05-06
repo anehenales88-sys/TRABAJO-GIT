@@ -1,0 +1,17 @@
+package ultimoEntregable;
+
+public class Animal {
+	
+	    protected String nombre;
+	    protected int edad;
+	    protected String especie;
+
+	    public void mover() {
+	        System.out.println("El animal se esta moviendo");
+	    }
+
+	    public void respirar() {
+	        System.out.println("El animal esta respirando");
+	    }
+	}
+
