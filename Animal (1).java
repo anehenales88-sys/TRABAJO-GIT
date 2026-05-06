@@ -13,5 +13,9 @@ public class Animal {
 	    public void respirar() {
 	        System.out.println("El animal esta respirando");
 	    }
+
+	    public void mostrarInfo() {
+   	 	System.out.println("Este es un animal del ecosistema.");
+}
 	}
 
